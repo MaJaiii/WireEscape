@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 362c949fb204fda4983558b95288aae3, type: 3}
+  m_Name: InputMaster
+  m_EditorClassIdentifier: 
+  FieldKey:
+    Enter: 16
+    Cancel: 1
+    Left:
+      type: 10
+      Negative: 1
+    Right:
+      type: 10
+      Negative: 0
+    Jump: 0
+    AimAngleX: 12
+    AimAngleY: 13
+    WireShoot: 7
+    Pause: 8
+  MenuKey:
+    Enter: 0
+    Cancel: 1
+    Left:
+      type: 10
+      Negative: 1
+    Right:
+      type: 10
+      Negative: 0
+    CharaSelectRight: 3
+    CharaSelectLeft: 9
+    Up:
+      type: 11
+      Negative: 0
+    Down:
+      type: 11
+      Negative: 1
